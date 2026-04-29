@@ -1,0 +1,28 @@
+# ============================================================
+# FOREX BOT - PYTHON DEPENDENCIES
+# ============================================================
+# Install all dependencies with:
+#   pip install -r requirements.txt
+#
+# Python version required: 3.11+
+# ============================================================
+
+# --- Data handling & numerics ---
+pandas==2.2.2
+numpy==1.26.4
+
+# --- Plotting & visualisation ---
+matplotlib==3.9.0
+mplfinance==0.12.10b0
+
+# --- Market data download ---
+yfinance==0.2.40
+
+# --- MT4 communication via ZeroMQ ---
+pyzmq==26.0.3
+
+# --- Machine learning (Phase 2 – included now so env is ready) ---
+scikit-learn==1.5.0
+
+# --- Timezone handling ---
+pytz==2024.1
