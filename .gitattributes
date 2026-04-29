@@ -1,0 +1,6 @@
+# Force Python detection
+*.py linguist-detectable=true
+*.py linguist-language=Python
+
+# Mark MQL files as vendored (so Python dominates)
+mt4/* linguist-vendored=true
